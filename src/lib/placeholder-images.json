@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "gallery-1",
+      "description": "A person surfing on a wave.",
+      "imageUrl": "https://images.unsplash.com/photo-1681461655144-2aed598d1501?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzdXJmaW5nJTIwb2NlYW58ZW58MHx8fHwxNzYzNzE2NzU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "surfing ocean"
+    },
+    {
+      "id": "gallery-2",
+      "description": "A beautiful mountain landscape at sunrise.",
+      "imageUrl": "https://images.unsplash.com/photo-1610552050890-fe99536c2615?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb3VudGFpbiUyMGxhbmRzY2FwZXxlbnwwfHx8fDE3NjM2OTg4MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain landscape"
+    },
+    {
+      "id": "gallery-3",
+      "description": "A city skyline at night.",
+      "imageUrl": "https://images.unsplash.com/photo-1505811210036-052144988918?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjaXR5JTIwbmlnaHR8ZW58MHx8fHwxNzYzNzA3ODkzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city night"
+    },
+    {
+      "id": "gallery-4",
+      "description": "A close-up of a colorful flower.",
+      "imageUrl": "https://images.unsplash.com/photo-1632736505270-a7a456a9e6ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmbG93ZXIlMjBtYWNyb3xlbnwwfHx8fDE3NjM2MjY3NDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "flower macro"
+    },
+    {
+      "id": "gallery-5",
+      "description": "A delicious plate of food.",
+      "imageUrl": "https://images.unsplash.com/photo-1719461306478-67d7612ba835?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmb29kJTIwZGVsaWNpb3VzfGVufDB8fHx8MTc2MzcxNjc1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "food delicious"
+    },
+    {
+      "id": "gallery-6",
+      "description": "A cute puppy playing in a field.",
+      "imageUrl": "https://images.unsplash.com/photo-1619980201524-2f237decc377?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwdXBweSUyMGRvZ3xlbnwwfHx8fDE3NjM2NzcwNjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "puppy dog"
+    }
+  ]
 }
